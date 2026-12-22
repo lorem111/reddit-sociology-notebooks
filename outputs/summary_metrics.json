@@ -1,0 +1,223 @@
+{
+  "dataset": "TRPData \u2014 Empirical r/TheRedPill Discourse Corpus (2013\u20132026)",
+  "source_url": "https://trpdata.com/dataset",
+  "companion_compare_url": "https://trpdata.com/compare",
+  "corpus_stats": {
+    "posts": 10266,
+    "items": 70465,
+    "leaf": 32233,
+    "themeonly": 24277,
+    "none": 13951,
+    "missing": 4,
+    "invalid": 0,
+    "nthemes": 89,
+    "nleaves": 322,
+    "leaves_used": 322,
+    "sampled": true
+  },
+  "theme_counts": {
+    "total": 89,
+    "belief": 45,
+    "method": 44,
+    "origin_v2": 80,
+    "origin_v3": 9,
+    "categories": 18,
+    "leaves_total": 322
+  },
+  "concentration": {
+    "themes_gini_posts": 0.3175,
+    "themes_norm_entropy_posts": 0.9639,
+    "leaves_gini_posts": 0.5328,
+    "leaves_norm_entropy_posts": 0.9142,
+    "top_10_theme_edge_share_pct": 23.26
+  },
+  "weighting_sensitivity": {
+    "spearman_posts_vs_log10weight": 0.99979,
+    "kendall_posts_vs_log10weight": 0.99476,
+    "spearman_posts_vs_raw_score_sum": 0.99539,
+    "spearman_log10weight_vs_raw_score_sum": 0.99634,
+    "max_abs_rank_shift_log10": 2.0,
+    "mean_jensen_gap_log10": 0.1001
+  },
+  "quarantine_sensitivity": {
+    "pre_2013_2017_edges": 36377,
+    "transition_2018_edges": 7186,
+    "post_2019_2026_edges": 8244,
+    "pre_belief_share_pct": 49.31,
+    "post_belief_share_pct": 46.53,
+    "belief_share_delta_pp": -2.78,
+    "belief_shift_z": -4.551,
+    "belief_shift_p": 5.329483498295318e-06,
+    "significant_themes_fdr05_excl2018": 27,
+    "significant_themes_fdr05_incl2018": 22,
+    "delta_stability_spearman_excl_vs_incl2018": 0.99578
+  },
+  "top_risers_post_quarantine": [
+    {
+      "id": "B26",
+      "name": "Action and exposure beat analysis",
+      "kind": "belief",
+      "delta_pp_excl2018": 1.2861,
+      "q_excl2018": 0.0
+    },
+    {
+      "id": "M17",
+      "name": "Approach in person and absorb rejection",
+      "kind": "method",
+      "delta_pp_excl2018": 0.9514,
+      "q_excl2018": 2.3810742932894868e-08
+    },
+    {
+      "id": "B25",
+      "name": "Discipline and reward conditioning",
+      "kind": "belief",
+      "delta_pp_excl2018": 0.8194,
+      "q_excl2018": 1.0828479825586435e-06
+    },
+    {
+      "id": "M11",
+      "name": "Put mission and hobbies first",
+      "kind": "method",
+      "delta_pp_excl2018": 0.7996,
+      "q_excl2018": 4.332240666656458e-05
+    },
+    {
+      "id": "B20",
+      "name": "Neediness and scarcity create dependency",
+      "kind": "belief",
+      "delta_pp_excl2018": 0.7518,
+      "q_excl2018": 8.447869405014963e-06
+    }
+  ],
+  "top_fallers_post_quarantine": [
+    {
+      "id": "B34",
+      "name": "Society misleads and discards men",
+      "kind": "belief",
+      "delta_pp_excl2018": -1.0745,
+      "q_excl2018": 2.3212094342829815e-06
+    },
+    {
+      "id": "B35",
+      "name": "Feminism is harmful",
+      "kind": "belief",
+      "delta_pp_excl2018": -1.0137,
+      "q_excl2018": 5.7803761777108775e-12
+    },
+    {
+      "id": "M35",
+      "name": "Stay calm and non-reactive",
+      "kind": "method",
+      "delta_pp_excl2018": -0.8284,
+      "q_excl2018": 0.00015747494626843533
+    },
+    {
+      "id": "B15",
+      "name": "Emotion-driven and self-justifying (hamster, solipsism)",
+      "kind": "belief",
+      "delta_pp_excl2018": -0.808,
+      "q_excl2018": 9.648558932202016e-06
+    },
+    {
+      "id": "B32",
+      "name": "Legal and institutional bias against men",
+      "kind": "belief",
+      "delta_pp_excl2018": -0.7854,
+      "q_excl2018": 2.1238533792100613e-06
+    }
+  ],
+  "top_rank_risers_log10weight": [
+    {
+      "id": "M40",
+      "name": "Protect against legal and financial exposure",
+      "kind": "method",
+      "rank_posts": 41.0,
+      "rank_weight": 39.0,
+      "rank_shift_log10": 2.0,
+      "avg_score": 353.74030354131537
+    },
+    {
+      "id": "B14",
+      "name": "Infidelity when opportunity allows",
+      "kind": "belief",
+      "rank_posts": 60.0,
+      "rank_weight": 58.0,
+      "rank_shift_log10": 2.0,
+      "avg_score": 335.9019607843137
+    },
+    {
+      "id": "B25",
+      "name": "Discipline and reward conditioning",
+      "kind": "belief",
+      "rank_posts": 24.0,
+      "rank_weight": 23.0,
+      "rank_shift_log10": 1.0,
+      "avg_score": 349.66916354556804
+    },
+    {
+      "id": "B13",
+      "name": "Respect and loyalty are conditional",
+      "kind": "belief",
+      "rank_posts": 30.0,
+      "rank_weight": 29.0,
+      "rank_shift_log10": 1.0,
+      "avg_score": 330.28011204481794
+    },
+    {
+      "id": "B42",
+      "name": "Work, money and independence",
+      "kind": "belief",
+      "rank_posts": 79.0,
+      "rank_weight": 78.0,
+      "rank_shift_log10": 1.0,
+      "avg_score": 344.23414634146343
+    }
+  ],
+  "top_rank_fallers_log10weight": [
+    {
+      "id": "M23",
+      "name": "Tease and use push-pull",
+      "kind": "method",
+      "rank_posts": 39.0,
+      "rank_weight": 40.0,
+      "rank_shift_log10": -1.0,
+      "avg_score": 314.0316139767055
+    },
+    {
+      "id": "B10",
+      "name": "Sexual history lowers long-term suitability",
+      "kind": "belief",
+      "rank_posts": 64.0,
+      "rank_weight": 65.0,
+      "rank_shift_log10": -1.0,
+      "avg_score": 301.8551912568306
+    },
+    {
+      "id": "B09",
+      "name": "Female value declines with age (the wall)",
+      "kind": "belief",
+      "rank_posts": 58.0,
+      "rank_weight": 59.0,
+      "rank_shift_log10": -1.0,
+      "avg_score": 294.77590361445783
+    },
+    {
+      "id": "M32",
+      "name": "Vet before committing",
+      "kind": "method",
+      "rank_posts": 29.0,
+      "rank_weight": 30.0,
+      "rank_shift_log10": -1.0,
+      "avg_score": 312.64993026499303
+    },
+    {
+      "id": "M20",
+      "name": "Read cues and subtext",
+      "kind": "method",
+      "rank_posts": 35.0,
+      "rank_weight": 36.0,
+      "rank_shift_log10": -1.0,
+      "avg_score": 310.2604651162791
+    }
+  ]
+}

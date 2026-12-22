@@ -1,0 +1,24 @@
+name: Reproduce Analysis
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/reproduce_all.py
+      - run: |
+          test -f figures/01_taxonomy_prevalence.png
+          test -f figures/02_corpus_timeline_quarantine.png
+          test -f figures/03_weighting_sensitivity.png
+          test -f figures/04_quarantine_shift_analysis.png
+          test -f outputs/summary_metrics.json

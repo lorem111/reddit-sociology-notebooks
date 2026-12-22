@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "reddit-sociology-notebooks: Reproducible Sensitivity & Taxonomy Analysis of r/TheRedPill (2013–2026)"
+message: "If you use these notebooks, scripts, or figures in research or reporting, please cite this repository and the companion TRPData interactive corpus."
+type: software
+authors:
+  - name: "TRPData Research"
+    website: "https://trpdata.com"
+repository-code: "https://github.com/lorem111/reddit-sociology-notebooks"
+url: "https://trpdata.com"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-22"
+keywords:
+  - computational-social-science
+  - sociology
+  - reddit
+  - sensitivity-analysis
+  - jupyter-notebook
+  - open-data
+  - content-analysis
+references:
+  - type: dataset
+    title: "TRPData — Empirical r/TheRedPill Discourse Corpus (2013–2026)"
+    url: "https://trpdata.com/dataset"
+    authors:
+      - name: "TRPData"
+        website: "https://trpdata.com"
